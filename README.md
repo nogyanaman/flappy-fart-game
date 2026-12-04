@@ -5,7 +5,7 @@ Inspired by the viral "Tiger Shroff fart" internet moment — a clip from *Baagh
 
 ## Overview
 
-**Flappy Fart** is a single-file HTML5 arcade game packaged as desktop and mobile applications. The project was developed to explore the feasibility of building and shipping a game using AI-assisted development, without prior experience in heavyweight game engines such as Unity or Godot.
+**Flappy Fart** is a single-file HTML5 arcade game packaged as desktop and mobile applications. The project was developed to explore the feasibility of building and shipping a game using AI-assisted development, without prior experience in heavyweight and complex game engines such as Unity or Godot.
 
 ### Technical Stack
 
