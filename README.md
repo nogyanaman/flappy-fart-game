@@ -1,7 +1,7 @@
 # Flappy Fart
 
 A flappy-bird style browser based game built as a first-time game development experiment.  
-Inspired by the viral "Tiger Shroff fart" internet moment — a clip from *Baaghi* promotions where Tiger Shroff sat on a horn during a game segment, producing a sound widely misreported as flatulence. He later clarified on Instagram Live with Kriti Sanon that it was the horn, not a fart.
+Inspired by the viral "Tiger Shroff fart" internet moment — a clip from *Baaghi* promotions where Tiger Shroff sat on a horn during a game segment, producing a sound widely misreported as flatulence. He later clarified on Instagram Live that it was the horn, not a fart.
 
 ## Overview
 
