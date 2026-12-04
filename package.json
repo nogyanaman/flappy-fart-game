@@ -1,0 +1,44 @@
+{
+  "name": "flappy-fart",
+  "version": "1.0.0",
+  "description": "Flappy Fart - Arcade Desktop Game",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win nsis portable",
+    "build:mac": "electron-builder --mac dmg dir"
+  },
+  "build": {
+    "appId": "com.flappyfart.game",
+    "productName": "Flappy Fart",
+    "electronVersion": "33.4.11",
+    "files": [
+      "index.html",
+      "main.js",
+      "icon.ico",
+      "icon.png"
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ],
+      "icon": "icon.ico",
+      "signAndEditExecutable": false
+    },
+    "mac": {
+      "category": "public.app-category.arcade-games",
+      "target": [
+        "dmg",
+        "dir"
+      ],
+      "icon": "icon.png"
+    }
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "^25.1.8",
+    "electron-packager": "^17.1.2",
+    "rcedit": "^4.0.1"
+  }
+}
